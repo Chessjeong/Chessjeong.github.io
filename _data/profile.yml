@@ -35,7 +35,7 @@ education:
     url: https://en.snu.ac.kr/
   - name: KAIST
     position: B.S. in Electrical Engineering
-    detail: "GPA: 3.72/4.3, Cum Laude"
+    detail: Cum Laude
     date: Mar. 2022 – Feb. 2026
     url: https://www.kaist.ac.kr/en/
 experience:
@@ -56,10 +56,3 @@ service:
     conferences:
       - name: ICLR
         years: [2027]
-awards:
-  - name: KAIST Undergraduate Research Program Grant
-    detail: KRW 5,000,000 in competitively awarded research funding.
-    date: '2025'
-  - name: SK hynix Scholarship Program
-    detail: Received an offer to join the scholarship and employment program.
-    date: '2025'

@@ -2,7 +2,7 @@
 title: "View Space: Learning Representation across Arbitrary Graphs"
 # Only the publication year is displayed; this date is for year grouping.
 date: 2026-01-01
-selected: false
+selected: true
 pub_type: conference
 pub_number: 1
 pub: International Conference on Machine Learning (ICML)
