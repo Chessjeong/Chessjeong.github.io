@@ -20,7 +20,7 @@ a:hover { color: #153b72; }
 .publication-venue { color: var(--accent); font-size: .8rem; font-weight: 700; }
 .publication-item { padding: 1.5rem; }
 .publication-item h3 { line-height: 1.5; }
-.publication-summary { font-size: 1rem; }
+.publication-label { color: var(--accent); white-space: nowrap; }
 .publication-list .publication-item { padding: 1.5rem 0; }
 .publication-list .publication-item:first-child { padding-top: 0; }
 .publication-list .publication-item:last-child { padding-bottom: 0; }

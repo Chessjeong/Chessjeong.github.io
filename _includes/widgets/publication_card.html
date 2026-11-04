@@ -1,10 +1,11 @@
 {% assign publications = include.publications %}
 <section id="publications" class="card border-0 shadow-sm bg-white mt-3" aria-labelledby="publications-heading">
   <div class="card-body p-4 p-lg-5">
-    <div class="section-heading mb-4">
+    <div class="section-heading mb-2">
       <h2 class="h4 mb-0" id="publications-heading">{% if include.title %}{{ include.title }}{% else %}Selected Recent Publications{% endif %}</h2>
       <a class="section-heading-link" href="{{ 'publications' | relative_url }}">All publications <span aria-hidden="true">→</span></a>
     </div>
+    {% include widgets/publication_legend.html %}
     <div class="publication-list">
     {% for item in publications limit:include.limit %}
       {% include widgets/publication_item.html item=item hide_bottom_border=forloop.last %}

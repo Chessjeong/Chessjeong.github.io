@@ -30,6 +30,13 @@ Open [localhost:4000](http://localhost:4000). Restart the server after changing 
 
 Set `selected: true` in a publication's front matter to feature it on the homepage.
 
+Publication labels use `pub_type` and `pub_number` in front matter. Types are
+`conference` (`C`), `technical_report` (`T`), and `arxiv_preprint` (`P`), defined in
+`_data/publication_types.yml`. Assign each new publication the next unused positive
+number within its type; keep existing numbers unchanged. Labels are shared between
+the homepage and Publications page. Classify technical reports as `T` even when
+hosted on arXiv, and conference papers as `C` even when an arXiv version exists.
+
 ## Deployment
 
 Pushes to `main` build and deploy the site to GitHub Pages. Pull requests run the build without deploying.
