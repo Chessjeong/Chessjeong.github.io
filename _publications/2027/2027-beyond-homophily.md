@@ -2,7 +2,7 @@
 title: "Beyond Homophily: Relation-wise Predictive Informativeness for Heterogeneous Graph Message Passing"
 # Only the conference year is displayed; this date is for year grouping.
 date: 2027-01-01
-selected: true
+selected: false
 pub_type: conference
 pub_number: 2
 pub: "ACM International Conference on Web Search and Data Mining (WSDM, main)"

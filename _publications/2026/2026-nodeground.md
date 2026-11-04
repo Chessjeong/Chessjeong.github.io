@@ -7,9 +7,9 @@ pub_number: 3
 pub: "arXiv preprint"
 pub_date: "2026"
 authors:
-  - Jinmo Lee
-  - Dooho Lee
-  - Minho Jeong
+  - Jinmo Lee*
+  - Dooho Lee*
+  - Minho Jeong*
   - Jaemin Yoo
 abstract: >-
   Benchmarks graph foundation models against dataset-specific supervised methods

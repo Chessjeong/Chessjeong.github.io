@@ -1,7 +1,7 @@
 ---
 title: "Distillation of Tabular Foundation Models into Efficient Predictors"
 date: 2026-10-01T10:31:22Z
-selected: false
+selected: true
 pub_type: arxiv_preprint
 pub_number: 4
 pub: "arXiv preprint"
