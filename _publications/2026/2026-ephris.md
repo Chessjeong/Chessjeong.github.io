@@ -4,7 +4,7 @@ date: 2026-09-29T08:59:16Z
 selected: false
 pub_type: arxiv_preprint
 pub_number: 1
-pub: "arXiv preprint"
+pub: "Preprint"
 pub_date: "2026"
 authors:
   - Dooho Lee

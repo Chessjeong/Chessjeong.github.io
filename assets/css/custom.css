@@ -17,7 +17,8 @@ a:hover { color: #153b72; }
 .section-heading-link { font-size: .875rem; white-space: nowrap; }
 .project-subtitle { font-weight: 600; }
 .project-links { display: flex; flex-wrap: wrap; gap: .7rem 1.5rem; font-size: .9rem; }
-.publication-venue { color: var(--accent); font-size: .8rem; font-weight: 700; }
+.publication-authors { font-size: 1rem; }
+.publication-venue { color: #5b6068; font-size: 1rem; line-height: 1.5; }
 .publication-item { padding: 1.5rem; }
 .publication-item h3 { line-height: 1.5; }
 .publication-label { color: var(--accent); white-space: nowrap; }

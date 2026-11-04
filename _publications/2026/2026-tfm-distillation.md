@@ -4,7 +4,7 @@ date: 2026-10-01T10:31:22Z
 selected: true
 pub_type: arxiv_preprint
 pub_number: 4
-pub: "arXiv preprint"
+pub: "Preprint"
 pub_date: "2026"
 authors:
   - Minho Jeong

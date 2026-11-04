@@ -4,7 +4,7 @@ date: 2026-09-30T13:06:59Z
 selected: false
 pub_type: arxiv_preprint
 pub_number: 3
-pub: "arXiv preprint"
+pub: "Preprint"
 pub_date: "2026"
 authors:
   - Jinmo Lee*

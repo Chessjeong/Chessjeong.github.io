@@ -5,8 +5,9 @@ date: 2027-01-01
 selected: false
 pub_type: conference
 pub_number: 2
-pub: "ACM International Conference on Web Search and Data Mining (WSDM, main)"
+pub: "ACM International Conference on Web Search and Data Mining (WSDM)"
 pub_date: "2027"
+pub_track: "Main Conference"
 authors:
   - Jinmo Lee
   - Doyun Choi

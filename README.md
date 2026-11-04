@@ -36,6 +36,8 @@ Publication labels use `pub_type` and `pub_number` in front matter. Types are
 number within its type; keep existing numbers unchanged. Labels are shared between
 the homepage and Publications page. Classify technical reports as `T` even when
 hosted on arXiv, and conference papers as `C` even when an arXiv version exists.
+Venue information appears below the authors. Use `pub` for the venue name,
+`pub_date` for the year, and optional `pub_track` for a track such as `Main Conference`.
 
 ## Deployment
 

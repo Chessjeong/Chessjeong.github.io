@@ -4,7 +4,7 @@ date: 2026-09-19
 selected: true
 pub_type: technical_report
 pub_number: 1
-pub: "arXiv preprint · Technical Report"
+pub: "Technical Report"
 pub_date: "2026"
 authors:
   - Minyong Cho*
