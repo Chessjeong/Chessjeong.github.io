@@ -3,7 +3,7 @@ title: "Beyond Homophily: Relation-wise Predictive Informativeness for Heterogen
 # Only the conference year is displayed; this date is for year grouping.
 date: 2027-01-01
 selected: true
-pub: "WSDM (main)"
+pub: "ACM International Conference on Web Search and Data Mining (WSDM, main)"
 pub_date: "2027"
 authors:
   - Jinmo Lee
