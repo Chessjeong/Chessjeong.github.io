@@ -1,6 +1,6 @@
 # Content sources
 
-Prepared on September 24, 2026. This file is excluded from the generated website.
+Prepared on September 24, 2026; updated on November 4, 2026. This file is excluded from the generated website.
 
 - The user-provided `CV (5).pdf` is the initial source for the biography, education, industry experience, teaching, honors, and professional email addresses. Subsequent direct user edits take precedence. Its bytes are preserved in `assets/files/minho-jeong-cv.pdf`.
 - [GitHub profile](https://github.com/Chessjeong): name, portrait, location, GitHub and LinkedIn profiles, and the pinned Causilo project.
@@ -8,6 +8,7 @@ Prepared on September 24, 2026. This file is excluded from the generated website
 - [View Space on arXiv](https://arxiv.org/abs/2512.11561): canonical title, full author names, paper URL, and ICML 2026 acceptance. Also corroborated by [the official repository](https://github.com/dooho00/graph-view-space) and [Jaemin Yoo's homepage](https://jaeminyoo.github.io/).
 - [Causilo Technical Report on arXiv](https://arxiv.org/abs/2609.22866): title, author order, September 19, 2026 date, preprint status, and concise research summary.
 - [Causilo repository](https://github.com/nums-ai/causilo): project description and code/model links.
+- User-provided WSDM 2027 decision email from Microsoft CMT, dated November 3, 2026: exact title of “Beyond Homophily: Relation-wise Predictive Informativeness for Heterogeneous Graph Message Passing” and acceptance to the main conference. The related CMT submission update dated August 25, 2026 supplies the author order and abstract; full author names are corroborated by the submission confirmation in the same email search.
 
 Editorial decisions:
 
@@ -18,6 +19,7 @@ Editorial decisions:
 - All five Causilo authors are marked with equal-contribution asterisks at the user's request. The redundant PDF link was removed; the Paper link leads to arXiv.
 - At the user's request, remove biography and project topic tags and append the “Previously” sentence to the research paragraph. Use lowercase “founding research scientist” only in the About Me biography; use “Founding Research Scientist” in the profile, experience, and metadata. The Causilo project subtitle is “Tabular Foundation Model”; its description emphasizes frontier-level predictive performance and fast inference, as described in the technical report.
 - The 2026-01-01 date in the View Space record is a sorting key for its conference year, not an asserted publication day. The rendered website displays only 2026.
+- The Beyond Homophily entry is selected for the homepage, grouped under its 2027 conference year, and explicitly marked “Accepted, Main Conference.” Its 2027-01-01 date is a grouping key, not an asserted publication day. No public paper or non-anonymous code link was verified, so no resource links were added. Oral/poster status is not specified in the acceptance email.
 - Show the CV's graduation GPA, “GPA: 3.72/4.3,” before “Cum Laude” in the KAIST education entry at the user's request. Programming-language lists remain in the CV.
 - Keep the SK hynix scholarship description as an offer, not a received scholarship.
 - The user confirmed participation as an ICLR 2027 reviewer on October 7, 2026. Under the “Professional Service” heading, show “Reviewer” followed by each conference as “Conference: year1, year2,” with years stored per conference for future additions.
