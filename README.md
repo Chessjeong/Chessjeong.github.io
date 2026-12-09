@@ -22,19 +22,20 @@ Open [localhost:4000](http://localhost:4000). Restart the server after changing 
 | Biography, contact details, education, and experience | `_data/profile.yml` |
 | Publications | `_publications/` |
 | Projects | `_data/projects.yml` |
-| Background section order and layout | `_data/background_sections.yml` |
-| Navigation | `_data/navigation.yml` |
+| Background rows, order, and box colors | `_data/background_sections.yml` |
 | Homepage layout | `index.html` |
-| Styles | `assets/css/custom.css` |
+| Styles | `assets/css/stylesheet.css` |
 | CV | `assets/files/minho-jeong-cv.pdf` |
 
-Set `selected: true` in a publication's front matter to feature it on the homepage.
+The design follows [Jon Barron's website](https://github.com/jonbarron/website): one
+column, no navigation bar. The homepage lists every publication; set `selected: true`
+in a publication's front matter to highlight it in yellow.
 
 Publication labels use `pub_type` and `pub_number` in front matter. Types are
 `conference` (`C`), `technical_report` (`T`), and `arxiv_preprint` (`P`), defined in
 `_data/publication_types.yml`. Assign each new publication the next unused positive
-number within its type; keep existing numbers unchanged. Labels are shared between
-the homepage and Publications page. Classify technical reports as `T` even when
+number within its type; keep existing numbers unchanged. Labels appear on the
+Publications page; the homepage hides them. Classify technical reports as `T` even when
 hosted on arXiv, and conference papers as `C` even when an arXiv version exists.
 Venue information appears below the authors. Use `pub` for the venue name,
 `pub_date` for the year, and optional `pub_track` for a track such as `Main Conference`.

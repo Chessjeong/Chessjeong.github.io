@@ -1,3 +1,1 @@
-<p class="small text-muted mb-4" aria-label="Publication types">
-  {% for publication_type in site.data.publication_types %}<span class="text-nowrap">[{{ publication_type[1].prefix }}] {{ publication_type[1].label }}</span>{% unless forloop.last %} · {% endunless %}{% endfor %}
-</p>
+<span class="legend" aria-label="Publication types">{% for publication_type in site.data.publication_types %}[{{ publication_type[1].prefix }}] {{ publication_type[1].label }}{% unless forloop.last %} · {% endunless %}{% endfor %}</span>

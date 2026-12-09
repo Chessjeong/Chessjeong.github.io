@@ -1,6 +1,7 @@
 # Pinned on the user's GitHub profile. Benchmark claims follow the Causilo 1.5 technical report
 # (https://arxiv.org/abs/2612.08668) and model card.
 - name: Causilo
+  url: https://github.com/nums-ai/causilo
   subtitle: State-of-the-Art Open-Weight Tabular Foundation Model (TFM)
   organization: Nums AI
   role: Co-creator

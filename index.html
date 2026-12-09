@@ -1,22 +1,73 @@
 ---
 layout: default
-title: Homepage
-navbar_title: Home
+title: Home
 ---
-<div class="row">
-  <div class="col-lg-3 col-md-4">{% include widgets/profile_card_mini.html %}</div>
-  <div class="col-lg-9 col-md-8">
-    {% include widgets/profile_card_bio_only.html %}
-    {% if site.data.display.homepage.show_selected_publications %}
-      {% assign pubs = site.publications | sort: 'date' | reverse | where: 'selected', true %}
-      {% if pubs.size > 0 %}{% include widgets/publication_card.html publications=pubs title='Selected Publications' hide_labels=true %}{% endif %}
-    {% endif %}
-    {% if site.data.projects.size > 0 %}{% include widgets/projects_card.html %}{% endif %}
-    {% if site.data.display.homepage.show_experience %}
-      {% assign featured_background = site.data.background_sections | where: 'featured', true %}
-      {% for category in featured_background %}{% include widgets/background_card.html category=category %}{% endfor %}
-      {% include widgets/experience_card.html %}
-    {% endif %}
-    {% if site.data.display.homepage.show_news and site.news.size > 0 %}{% include widgets/news_card.html limit=site.data.display.homepage.num_news %}{% endif %}
+{% assign profile = site.data.profile %}
+<header class="bio">
+  <div class="bio-text">
+    <h1 class="name">{{ profile.primary_name }}</h1>
+    {{ profile.short_bio }}
+    <p class="bio-links">
+      {% if profile.email %}<a href="mailto:{{ profile.email | encode_email }}">Email</a> &nbsp;/&nbsp;{% endif %}
+      {% if profile.academic_email %}<a href="mailto:{{ profile.academic_email | encode_email }}">SNU Email</a> &nbsp;/&nbsp;{% endif %}
+      {% if profile.cv_link %}<a href="{{ profile.cv_link | relative_url }}">CV</a> &nbsp;/&nbsp;{% endif %}
+      {% if profile.gscholar %}<a href="https://scholar.google.com/citations?user={{ profile.gscholar }}">Scholar</a> &nbsp;/&nbsp;{% endif %}
+      {% if profile.github %}<a href="https://github.com/{{ profile.github }}">GitHub</a>{% endif %}
+      {% if profile.linkedin %}&nbsp;/&nbsp; <a href="https://www.linkedin.com/in/{{ profile.linkedin }}/">LinkedIn</a>{% endif %}
+    </p>
   </div>
-</div>
+  {% if profile.portrait_url %}
+  <div class="bio-photo">
+    <a href="{{ profile.portrait_url | relative_url }}"><img src="{{ profile.portrait_url | relative_url }}" alt="Portrait of {{ profile.primary_name | escape }}" width="354" height="354"></a>
+  </div>
+  {% endif %}
+</header>
+
+<section class="section-header" id="research">
+  <h2>Research</h2>
+  <p>Representative papers are <span class="highlight">highlighted</span>. The <a href="{{ '/publications' | relative_url }}">publications page</a> numbers each paper by type.</p>
+</section>
+<section class="papers">
+  {% assign pubs = site.publications | sort: 'date' | reverse %}
+  {% for item in pubs %}{% include widgets/publication_item.html item=item highlight=true hide_label=true %}{% endfor %}
+</section>
+
+{% if site.data.projects.size > 0 %}
+<section class="section-header" id="projects">
+  <h2>Projects</h2>
+</section>
+<section class="papers">
+  {% for project in site.data.projects %}
+  <article class="paper">
+    {% if project.url %}<a href="{{ project.url }}" class="papertitle">{{ project.name }}</a>{% else %}<span class="papertitle">{{ project.name }}</span>{% endif %}
+    <div class="paper-subtitle">{{ project.subtitle }}</div>
+    <div class="paper-venue"><em>{% if project.role %}{{ project.role }}, {% endif %}{{ project.organization }}</em></div>
+    <div class="paper-links">{% for link in project.links %}<a href="{{ link.url }}">{{ link.name | downcase }}</a>{% unless forloop.last %} / {% endunless %}{% endfor %}</div>
+    <p class="paper-desc">{{ project.description }}</p>
+  </article>
+  {% endfor %}
+</section>
+{% endif %}
+
+<section class="section-header" id="background">
+  <h2>Background</h2>
+</section>
+<section class="misc">
+  {% for category in site.data.background_sections %}
+  {% assign items = profile[category.key] %}
+  {% if items.size > 0 %}
+  <div class="misc-row" id="{{ category.key }}">
+    <div class="misc-badge">
+      <div class="colored-box" style="background-color: {{ category.color }};">
+        <h2>{{ category.title }}</h2>
+      </div>
+    </div>
+    <div class="misc-links">
+      {% for item in items %}
+      <div>{% if item.url %}<a href="{{ item.url }}">{{ item.name }}</a>{% else %}{{ item.name }}{% endif %}{% if item.conferences %}: {% for conference in item.conferences %}{{ conference.name }} {{ conference.years | join: ', ' }}{% unless forloop.last %}; {% endunless %}{% endfor %}{% endif %}{% if item.position %}, {{ item.position }}{% endif %}{% if item.detail %} ({{ item.detail }}){% endif %}{% if item.date %}, {{ item.date }}{% endif %}</div>
+      {% endfor %}
+    </div>
+  </div>
+  {% endif %}
+  {% endfor %}
+</section>

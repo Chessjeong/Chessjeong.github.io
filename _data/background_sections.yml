@@ -1,12 +1,14 @@
+# Rows in the homepage Background section, in order. Colors follow the
+# Miscellanea boxes on https://github.com/jonbarron/website.
 - key: education
   title: Education
-  featured: false
+  color: "#fcb97d"
 - key: experience
   title: Industry Experience
-  featured: false
+  color: "#aaba9e"
 - key: teaching
   title: Teaching
-  featured: false
+  color: "#edd892"
 - key: service
   title: Professional Service
-  featured: false
+  color: "#c6b89e"
