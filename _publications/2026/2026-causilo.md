@@ -1,7 +1,7 @@
 ---
 title: "Causilo Technical Report"
 date: 2026-09-19
-selected: true
+selected: false
 pub_type: technical_report
 pub_number: 1
 pub: "Technical Report"
