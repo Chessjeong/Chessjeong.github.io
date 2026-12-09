@@ -2,12 +2,12 @@
 layout: about
 title: About
 permalink: /
-subtitle: Founding Research Scientist at <a href='https://github.com/nums-ai'>Nums AI</a> · Integrated M.S.–Ph.D. Student at <a href='https://en.snu.ac.kr/'>Seoul National University</a>
+subtitle: <span class='desc-part'>Founding Research Scientist at <a href='https://github.com/nums-ai'>Nums AI</a> ·</span> <span class='desc-part'>Integrated M.S.–Ph.D. Student at <a href='https://en.snu.ac.kr/'>Seoul National University</a></span>
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: true
+  image_circular: false
 
 selected_papers: true
 social: true

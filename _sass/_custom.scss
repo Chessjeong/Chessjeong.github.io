@@ -70,24 +70,73 @@
   }
 }
 
-// Homepage profile photo. The theme sizes it at 30% of the page (larger than the short
-// biography beside it, and full width on phones); use a smaller circular photo.
+// Homepage intro (see _layouts/about.liquid): name, subtitle and biography on the left, the
+// photo on the right spanning all of them with its top aligned to the name. On phones the
+// photo goes between the subtitle and the biography.
+.about-intro.has-profile {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    "header"
+    "photo"
+    "bio";
 
-@media (min-width: 576px) {
-  .profile {
-    width: 200px;
+  > .post-header {
+    grid-area: header;
   }
 
-  .profile.float-right {
-    margin-left: 2rem;
+  > .profile {
+    grid-area: photo;
+    width: 200px;
+    margin-bottom: 1.5rem;
+  }
+
+  > .about-bio {
+    grid-area: bio;
   }
 }
 
-@media (max-width: 575.98px) {
-  .profile.float-right,
-  .profile.float-left {
-    float: none !important;
-    width: 160px;
-    margin: 0 auto 1.5rem;
+.about-intro {
+  margin-bottom: 1.5rem;
+
+  // Each half of the subtitle wraps as a unit, so the narrower text column breaks the line
+  // at the "·" instead of leaving one word on a line of its own.
+  .desc .desc-part {
+    display: inline-block;
+  }
+}
+
+.about-intro .profile {
+  figure {
+    margin: 0;
+  }
+
+  img {
+    border-radius: 12px;
+  }
+}
+
+@media (min-width: 576px) {
+  .about-intro.has-profile {
+    grid-template-columns: minmax(0, 1fr) 200px;
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+      "header photo"
+      "bio photo";
+    column-gap: 1.5rem;
+
+    // The name's line box starts about 9px above its capital letters (40px Roboto at a
+    // 48px line height), so push the photo down to line up with the tops of the letters.
+    > .profile {
+      margin-top: 9px;
+      margin-bottom: 0;
+    }
+  }
+
+  .about-intro.has-profile.profile-left {
+    grid-template-columns: 200px minmax(0, 1fr);
+    grid-template-areas:
+      "photo header"
+      "photo bio";
   }
 }

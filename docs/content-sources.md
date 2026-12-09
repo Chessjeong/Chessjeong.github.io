@@ -3,7 +3,7 @@
 Prepared on September 24, 2026; updated on December 10, 2026. This file is excluded from the generated website.
 
 - The user-provided `CV (5).pdf` is the initial source for the biography, education, industry experience, teaching, honors, and professional email addresses. Subsequent direct user edits take precedence. On December 10, 2026, the user replaced the downloadable CV with an updated `CV.pdf` (two pages, LaTeX); its bytes were preserved in `assets/files/minho-jeong-cv.pdf`. Later that day the user supplied a revision whose only change drops the arXiv numbers from the four preprints; it replaces the previous file byte for byte (SHA-256 `891e031f…`).
-- [GitHub profile](https://github.com/Chessjeong): name, portrait, location, GitHub and LinkedIn profiles, and the pinned Causilo project.
+- [GitHub profile](https://github.com/Chessjeong): name, original portrait (replaced on December 10, 2026), location, GitHub and LinkedIn profiles, and the pinned Causilo project.
 - [Google Scholar](https://scholar.google.com/citations?user=d0IeCM4AAAAJ): the user supplied the profile URL. The profile was read in the browser on November 4, 2026 and listed six records: Causilo, View Space, and four additional arXiv preprints. Citation counts are not displayed on the website.
 - [View Space on arXiv](https://arxiv.org/abs/2512.11561): canonical title, full author names, paper URL, and ICML 2026 acceptance. Also corroborated by [the official repository](https://github.com/dooho00/graph-view-space) and [Jaemin Yoo's homepage](https://jaeminyoo.github.io/).
 - [Causilo Technical Report on arXiv](https://arxiv.org/abs/2609.22866): title, author order, September 19, 2026 date, preprint status, and concise research summary.
@@ -47,7 +47,8 @@ Editorial decisions:
   - At the user's request, publications show only Paper (arXiv), Code, and, for the two Causilo reports, Weights (Hugging Face) buttons. Abs and Bib buttons and View Space's OpenReview link are dropped; abstracts stay in the BibTeX as metadata. The labels come from a local `_layouts/bib.liquid` override.
   - At the user's request, al-folio's lowercase titles are capitalized: the About and Publications nav items and page titles, and the homepage “Selected Publications” heading (via CSS, since the theme hard-codes it).
   - At the user's request, an “All publications →” link under the homepage Selected Publications leads to the full Publications page.
-  - At the user's request, the homepage portrait is a 200px circle (160px and centered on phones) instead of al-folio's 30%-width square, and the “Seoul, Korea” line under it is removed.
+  - On December 10, 2026, the user supplied a new portrait (aquarium photo) to replace the GitHub profile photo. `assets/img/prof_pic.jpg` is a 480×600 portrait crop around the face, with camera metadata (Exif) removed.
+  - At the user's request, the homepage portrait is a 200px-wide rounded rectangle whose top lines up with the name, beside the name, subtitle and biography (`_layouts/about.liquid` override), instead of al-folio's 30%-width photo floated beside the biography only. On phones it sits between the subtitle and the biography. The “Seoul, Korea” line under it is removed.
   - At the user's request, the CV nav item opens the PDF directly (via `nav_url` in a local `_includes/header.liquid` override) instead of an al-folio web CV page. `/cv/` remains as a redirect to the PDF.
 - Deployment targets the user-provided existing repository `Chessjeong/Chessjeong.github.io`, as explicitly requested after the local preview review. The initial repository commit is preserved.
 
