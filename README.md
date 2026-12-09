@@ -49,8 +49,8 @@ grouped by year.
 - `abstract` is kept as metadata but not shown.
 - Append `*` (equal contribution) or `†` (core model development) to an author's last name,
   and spell out the mark in `note`, which appears below the venue line.
-- Technical reports use `@techreport` with `institution`; `_includes/hook/bib.liquid` prints
-  them as "Technical Report, <institution>".
+- Technical reports use `@techreport`; `_includes/hook/bib.liquid` prints them as "Technical Report".
+- No entry sets `month`: the site shows only the year.
 
 ## Deployment
 
