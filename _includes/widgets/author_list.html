@@ -50,7 +50,7 @@
 {%- if has_eq_contrib or has_corresponding %}
 <mark>(
     {%- if has_eq_contrib -%}
-        * <i> equal contribution</i>
+        * <i> {% if include.eq_contrib_label %}{{ include.eq_contrib_label }}{% else %}equal contribution{% endif %}</i>
     {%- endif -%}
     {%- if has_corresponding -%}
         {%- if has_eq_contrib -%}, {% endif -%}

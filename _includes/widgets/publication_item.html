@@ -2,7 +2,7 @@
 {% assign publication_type = site.data.publication_types[item.pub_type] %}
 <article class="publication-item {% unless include.hide_bottom_border %}border-bottom{% endunless %}">
   <h3 class="h5 mb-2">{% if publication_type and item.pub_number and include.hide_label != true %}<span class="publication-label" aria-label="{{ publication_type.label }} {{ item.pub_number }}">[{{ publication_type.prefix }}{{ item.pub_number }}]</span> {% endif %}{{ item.title }}</h3>
-  <p class="publication-authors mb-2">{% include widgets/author_list.html authors=item.authors %}</p>
+  <p class="publication-authors mb-2">{% include widgets/author_list.html authors=item.authors eq_contrib_label=item.eq_contrib_label %}</p>
   <p class="publication-venue mb-2">{{ item.pub }}{% if item.pub_date %}{% if item.pub_type == 'conference' %} {% else %}, {% endif %}{{ item.pub_date }}{% endif %}{% if item.pub_track %}, {{ item.pub_track }}{% endif %}.</p>
   {% if item.links.size > 0 %}<div class="project-links">
     {% for link in item.links %}

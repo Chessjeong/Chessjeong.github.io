@@ -38,6 +38,9 @@ the homepage and Publications page. Classify technical reports as `T` even when
 hosted on arXiv, and conference papers as `C` even when an arXiv version exists.
 Venue information appears below the authors. Use `pub` for the venue name,
 `pub_date` for the year, and optional `pub_track` for a track such as `Main Conference`.
+Append `*` to an author name to mark equal contribution. The note reads
+"equal contribution" unless the publication sets `eq_contrib_label`, for example
+`Core Model Development`.
 
 ## Deployment
 

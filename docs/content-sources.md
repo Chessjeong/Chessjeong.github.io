@@ -1,6 +1,6 @@
 # Content sources
 
-Prepared on September 24, 2026; updated on November 4, 2026. This file is excluded from the generated website.
+Prepared on September 24, 2026; updated on December 9, 2026. This file is excluded from the generated website.
 
 - The user-provided `CV (5).pdf` is the initial source for the biography, education, industry experience, teaching, honors, and professional email addresses. Subsequent direct user edits take precedence. Its bytes are preserved in `assets/files/minho-jeong-cv.pdf`.
 - [GitHub profile](https://github.com/Chessjeong): name, portrait, location, GitHub and LinkedIn profiles, and the pinned Causilo project.
@@ -8,6 +8,7 @@ Prepared on September 24, 2026; updated on November 4, 2026. This file is exclud
 - [View Space on arXiv](https://arxiv.org/abs/2512.11561): canonical title, full author names, paper URL, and ICML 2026 acceptance. Also corroborated by [the official repository](https://github.com/dooho00/graph-view-space) and [Jaemin Yoo's homepage](https://jaeminyoo.github.io/).
 - [Causilo Technical Report on arXiv](https://arxiv.org/abs/2609.22866): title, author order, September 19, 2026 date, preprint status, and concise research summary.
 - [Causilo repository](https://github.com/nums-ai/causilo): project description and code/model links.
+- [Causilo 1.5 Technical Report on arXiv](https://arxiv.org/abs/2612.08668): title, author order, December 5, 2026 submission timestamp, and research summary. Its Contributors appendix lists Minho Jeong, Dooho Lee, and Jinmo Lee under “Core Model Development.” The [Causilo 1.5 model card](https://huggingface.co/nums-ai/causilo-1.5) supplies the model link and cites the same report.
 - [Message Passing Does More with Less for In-Context Learning on Graphs](https://arxiv.org/abs/2609.37057): canonical title, author order, September 29, 2026 submission timestamp, and Ephris research summary. Its [public repository](https://github.com/nums-ai/ephris) verifies the code link.
 - [Molecular Property Prediction under Structural Shift with Tabular Foundation Models](https://arxiv.org/abs/2609.38744): canonical title, author order, September 30, 2026 submission timestamp, and MolPAIR research summary.
 - [NodeGround: A Node Classification Benchmark in the Graph Foundation Model Era](https://arxiv.org/abs/2609.39673): canonical title, author order, September 30, 2026 submission timestamp, and benchmark summary.
@@ -34,6 +35,7 @@ Editorial decisions:
 - Following the user's November 4 homepage feedback, omit the GPA and Honors section, including the KAIST research grant and SK hynix scholarship/employment-program offer, from the homepage. Keep the KAIST degree's Cum Laude distinction; detailed credentials remain in the existing CV.
 - On mobile screens below 768px, use a 64px portrait beside the profile identity and keep all six contact/resource links on one row. Shorten email labels, show social links as labeled icons, and abbreviate Curriculum Vitae as CV; retain the desktop profile presentation.
 - The user confirmed participation as an ICLR 2027 reviewer on October 7, 2026. Under the “Professional Service” heading, show “Reviewer” followed by each conference as “Conference: year1, year2,” with years stored per conference for future additions.
+- At the user's December 9, 2026 request, add the Causilo 1.5 Technical Report as `[T2]` and feature it on the homepage; Causilo 1.0 stays selected. The user designated Minho Jeong, Jinmo Lee, and Dooho Lee as co-first authors and asked for the report's own wording, so these three names carry asterisks with the note “Core Model Development” instead of “equal contribution.” Authors keep the arXiv byline order.
 - Deployment targets the user-provided existing repository `Chessjeong/Chessjeong.github.io`, as explicitly requested after the local preview review. The initial repository commit is preserved.
 
 Template: [luost26/academic-homepage](https://github.com/luost26/academic-homepage), upstream commit `7bd10b6`. Original MIT license and footer attribution retained.
