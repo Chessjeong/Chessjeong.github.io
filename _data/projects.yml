@@ -1,18 +1,22 @@
-# Pinned on the user's GitHub profile; description based on the technical report and project README.
+# Pinned on the user's GitHub profile. Benchmark claims follow the Causilo 1.5 technical report
+# (https://arxiv.org/abs/2612.08668) and model card.
 - name: Causilo
-  subtitle: Tabular Foundation Model
+  subtitle: State-of-the-Art Open-Weight Tabular Foundation Model (TFM)
   organization: Nums AI
   role: Co-creator
   description: >-
-    Use pretrained models for tabular classification and regression through a scikit-learn-compatible
-    interface. Causilo supports numerical and categorical features; the code, model weights,
-    and getting-started guide are linked below.
+    At its December 2026 release, Causilo 1.5 ranked first on TabArena (2,037 Elo) and BeyondArena
+    (1,455 Elo), leading ten general, multimodal, and scientific tabular benchmarks. Pretrained only on synthetic tables,
+    it handles classification and regression without fine-tuning through a scikit-learn interface.
   links:
+    - name: Technical Report
+      url: https://arxiv.org/abs/2612.08668
+      icon: fas fa-file-alt
     - name: Code
       url: https://github.com/nums-ai/causilo
       icon: fab fa-github
     - name: Model
-      url: https://huggingface.co/nums-ai/causilo
+      url: https://huggingface.co/nums-ai/causilo-1.5
       icon: fas fa-cube
     - name: Documentation
       url: https://github.com/nums-ai/causilo#readme
