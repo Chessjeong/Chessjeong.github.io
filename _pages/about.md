@@ -7,9 +7,7 @@ subtitle: Founding Research Scientist at <a href='https://github.com/nums-ai'>Nu
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false
-  more_info: >
-    <p>Seoul, Korea</p>
+  image_circular: true
 
 selected_papers: true
 social: true

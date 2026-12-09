@@ -13,7 +13,7 @@ overrides:
     gem_version: 1.0.15
     upstream_path: _includes/selected_papers.liquid
     upstream_sha256: 2ea68b7784ce9638aa1f4f81c4fd2508f05c315bad0cf6c63223fe526de1e364
-    local_sha256: 3fddd2e215c4d1c76775988bfca8ae6e4a3f5ccb980709cb54ca226a2dc0bcaf
+    local_sha256: 2b55f1034bfeb145bde9faa98496bc83c89271a56c8795f7c94801a3eeeab305
     acknowledged_at: '2026-12-10'
   _layouts/bib.liquid:
     owner: al_folio_core

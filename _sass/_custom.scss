@@ -56,3 +56,38 @@
 .post article > h2 > a[href$="/publications/"] {
   text-transform: capitalize;
 }
+
+// Link to the full list below the homepage's Selected Publications (_includes/selected_papers.liquid).
+.all-publications-link {
+  margin-top: -0.25rem;
+  margin-bottom: 2rem;
+  text-align: right;
+  font-weight: 500;
+
+  i {
+    font-size: 0.85em;
+    margin-left: 0.25rem;
+  }
+}
+
+// Homepage profile photo. The theme sizes it at 30% of the page (larger than the short
+// biography beside it, and full width on phones); use a smaller circular photo.
+
+@media (min-width: 576px) {
+  .profile {
+    width: 200px;
+  }
+
+  .profile.float-right {
+    margin-left: 2rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .profile.float-right,
+  .profile.float-left {
+    float: none !important;
+    width: 160px;
+    margin: 0 auto 1.5rem;
+  }
+}
