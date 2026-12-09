@@ -1,6 +1,6 @@
 # Content sources
 
-Prepared on September 24, 2026; updated on December 10, 2026. This file is excluded from the generated website.
+Prepared on September 24, 2026; updated on December 9, 2026. This file is excluded from the generated website.
 
 - The user-provided `CV (5).pdf` is the initial source for the biography, education, industry experience, teaching, honors, and professional email addresses. Subsequent direct user edits take precedence. On December 10, 2026, the user replaced the downloadable CV with an updated `CV.pdf` (two pages, LaTeX); its bytes are preserved in `assets/files/minho-jeong-cv.pdf`.
 - [GitHub profile](https://github.com/Chessjeong): name, portrait, location, GitHub and LinkedIn profiles, and the pinned Causilo project.
@@ -39,6 +39,4 @@ Editorial decisions:
 - At the user's December 9, 2026 request, add the Causilo 1.5 Technical Report as `[T2]` and feature it on the homepage. The user later removed `[T1]` Causilo Technical Report (1.0) from homepage Selected Publications; it remains on the full Publications page, so Selected Publications shows `[T2]` Causilo 1.5, `[P4]` Distillation, and `[C1]` View Space. The user designated Minho Jeong, Jinmo Lee, and Dooho Lee as co-first authors and asked for the report's own wording, so these three names carry asterisks with the note “Core Model Development” instead of “equal contribution.” Authors keep the arXiv byline order.
 - Deployment targets the user-provided existing repository `Chessjeong/Chessjeong.github.io`, as explicitly requested after the local preview review. The initial repository commit is preserved.
 
-- On December 10, 2026, at the user's request for a cleaner look, restyle the site after [jonbarron/website](https://github.com/jonbarron/website), whose README permits personal reuse. The site uses one 816px column, Lato at 14px, blue links with orange hover, a round portrait beside the bio, and a single Email / SNU Email / CV / Scholar / GitHub / LinkedIn line. The navigation bar, Bootstrap, and page scripts are removed. The homepage lists every publication with `selected: true` papers highlighted in yellow and labels hidden. Projects follow as paper-style rows. Education, Industry Experience, Teaching, and Professional Service appear as Barron-style colored boxes under “Background.” Venues read “*Venue*, year[, track]” for every type. Paper links read arXiv / code / model / OpenReview. Without paper thumbnails, rows are text-only. The Publications page keeps the type labels and year groups in the same style. The homepage title is now the name alone.
-
-Templates: visual design adapted from [jonbarron/website](https://github.com/jonbarron/website); Jekyll structure from [luost26/academic-homepage](https://github.com/luost26/academic-homepage), upstream commit `7bd10b6`. Original MIT license retained; the footer credits both.
+Template: [luost26/academic-homepage](https://github.com/luost26/academic-homepage), upstream commit `7bd10b6`. Original MIT license and footer attribution retained.

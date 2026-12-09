@@ -1,0 +1,39 @@
+<aside class="profile-sidebar sticky-top" aria-label="Profile">
+  <div class="card border-0 shadow-sm bg-white">
+    <div class="card-body p-4 text-center profile-card-body">
+      <div class="profile-header">
+        {% if site.data.profile.portrait_url %}
+        <img src="{{ site.data.profile.portrait_url | relative_url }}" class="profile-portrait" width="200" height="200" alt="Portrait of {{ site.data.profile.primary_name | escape }}">
+        {% endif %}
+        <div class="profile-identity">
+          <h1 class="h4 mt-3 mb-3">{{ site.data.profile.primary_name }}</h1>
+          {% for position in site.data.profile.positions %}
+          <div class="profile-position small mb-3">
+            <div>{{ position.name }}</div>
+            {% if position.url %}<a href="{{ position.url }}">{{ position.institution }}</a>{% else %}{{ position.institution }}{% endif %}
+          </div>
+          {% endfor %}
+          <p class="small text-muted mb-0"><i class="fas fa-map-marker-alt mr-1" aria-hidden="true"></i> {{ site.data.profile.location }}</p>
+        </div>
+      </div>
+      <hr>
+      <div class="profile-links">
+        {% if site.data.profile.email and site.data.profile.email != '' %}
+        <a href="mailto:{{ site.data.profile.email | encode_email }}" aria-label="Email at Nums AI" title="Work email"><i class="fas fa-envelope" aria-hidden="true"></i> Work<span class="d-none d-md-inline"> email</span></a>
+        {% endif %}
+        {% if site.data.profile.academic_email %}
+        <a href="mailto:{{ site.data.profile.academic_email | encode_email }}" aria-label="Email at Seoul National University" title="SNU email"><i class="fas fa-envelope" aria-hidden="true"></i> SNU<span class="d-none d-md-inline"> email</span></a>
+        {% endif %}
+        {% if site.data.profile.gscholar and site.data.profile.gscholar != '' %}
+        {% assign scholar_url = site.data.profile.gscholar %}
+        {% unless scholar_url contains 'scholar.google' %}{% assign scholar_url = 'https://scholar.google.com/citations?user=' | append: scholar_url %}{% endunless %}
+        <a href="{{ scholar_url }}" aria-label="Google Scholar" title="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i><span class="d-none d-md-inline"> Google Scholar</span></a>
+        {% endif %}
+        {% if site.data.profile.github %}<a href="https://github.com/{{ site.data.profile.github }}" aria-label="GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i><span class="d-none d-md-inline"> GitHub</span></a>{% endif %}
+        {% if site.data.profile.linkedin %}<a href="https://www.linkedin.com/in/{{ site.data.profile.linkedin }}/" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i><span class="d-none d-md-inline"> LinkedIn</span></a>{% endif %}
+        {% if site.data.profile.cv_link %}<a href="{{ site.data.profile.cv_link | relative_url }}" aria-label="Curriculum Vitae" title="Curriculum Vitae"><i class="fas fa-file-alt" aria-hidden="true"></i> <span class="d-md-none">CV</span><span class="d-none d-md-inline">Curriculum Vitae</span></a>{% endif %}
+      </div>
+    </div>
+  </div>
+</aside>
+<div class="mt-3 d-md-none"></div>
