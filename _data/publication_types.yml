@@ -1,9 +1,0 @@
-conference:
-  prefix: C
-  label: Conference
-technical_report:
-  prefix: T
-  label: Technical Report
-arxiv_preprint:
-  prefix: P
-  label: arXiv Preprint

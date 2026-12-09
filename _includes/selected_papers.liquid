@@ -1,0 +1,5 @@
+{% comment %} Local override of al_folio_core's selected_papers.liquid: adds the venue-type legend. {% endcomment %}
+{% include pub_legend.liquid %}
+<div class="publications">
+  {% bibliography --group_by none --query @*[selected=true]* %}
+</div>

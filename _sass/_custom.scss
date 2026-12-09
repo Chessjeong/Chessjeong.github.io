@@ -1,0 +1,53 @@
+/*******************************************************************************
+ * Site-specific styles, loaded last from assets/css/main.scss.
+ ******************************************************************************/
+
+// Venue badges: the theme colors badge text with the card background, which turns
+// dark in dark mode. Use white bold text on every badge instead; the badge colors in
+// _data/venues.yml are chosen for white text.
+.publications ol.bibliography li .abbr abbr {
+  color: #fff !important;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+
+  a,
+  div {
+    color: #fff !important;
+  }
+}
+
+// Venue-type legend above publication lists (_includes/pub_legend.liquid).
+.pub-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin: 1rem 0 0.5rem;
+  font-size: 0.875rem;
+  color: var(--global-text-color-light);
+
+  .pub-legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+
+  .pub-legend-swatch {
+    display: inline-block;
+    width: 0.9rem;
+    height: 0.9rem;
+    border-radius: 0.2rem;
+  }
+}
+
+// Year headings on the Publications page: the theme draws them in the faint divider color,
+// right-aligned. Show them in the text color, left-aligned, under a visible divider.
+.publications h2.bibliography {
+  color: var(--global-text-color);
+  text-align: left;
+  font-size: 1.5rem;
+  font-weight: 400;
+  border-top: 1px solid var(--global-text-color-light);
+  padding-top: 0.75rem;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}

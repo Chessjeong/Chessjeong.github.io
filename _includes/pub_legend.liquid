@@ -1,0 +1,7 @@
+{% comment %} Venue-type legend shown above publication lists. Colors come from _data/venues.yml. {% endcomment %}
+{% assign venues = site.data.venues %}
+<div class="pub-legend">
+  <span class="pub-legend-item"><span class="pub-legend-swatch" style="background-color: {{ venues.ICML.color }}"></span>Conference</span>
+  <span class="pub-legend-item"><span class="pub-legend-swatch" style="background-color: {{ venues.arXiv.color }}"></span>Preprint</span>
+  <span class="pub-legend-item"><span class="pub-legend-swatch" style="background-color: {{ venues['Tech Report'].color }}"></span>Tech Report</span>
+</div>

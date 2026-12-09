@@ -7,3 +7,6 @@ _site/
 vendor/
 
 .DS_Store
+node_modules/
+assets/libs/
+.tweet-cache

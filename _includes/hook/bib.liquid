@@ -1,0 +1,10 @@
+{% comment %}
+  Hook included by al_folio_core's bib layout before the venue line is printed.
+  - Tech reports have no journal/booktitle, so show "Technical Report, <institution>".
+  - `additional_info` is markdownified upstream and leaves a trailing newline,
+    which renders as a stray space before ", <year>"; trim it.
+{% endcomment %}
+{% if entry.type == 'techreport' %}
+  {% capture entrytype %}<em>Technical Report, {{ entry.institution }}</em>{% endcapture %}
+{% endif %}
+{% assign entrytype = entrytype | strip_newlines | strip %}

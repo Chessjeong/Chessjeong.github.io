@@ -1,0 +1,14 @@
+# Badge colors for the `abbr` field in _bibliography/papers.bib, one color per venue type.
+# _includes/pub_legend.liquid reads the ICML, arXiv, and Tech Report colors for its legend,
+# so keep every venue of a type on the same anchor. Badge text is white (see _sass/_custom.scss);
+# each color has at least 4.5:1 contrast with white.
+"ICML":
+  url: https://icml.cc/
+  color: &conference "#1d4ed8"
+"WSDM":
+  url: https://www.wsdm-conference.org/
+  color: *conference
+"arXiv":
+  color: &preprint "#b45309"
+"Tech Report":
+  color: &techreport "#047857"

@@ -1,0 +1,27 @@
+---
+layout: null
+permalink: /cv/
+nav_url: /assets/files/minho-jeong-cv.pdf
+title: CV
+nav: true
+nav_order: 3
+sitemap: false
+---
+{%- comment -%}
+  The navbar links straight to the PDF through `nav_url` (see _includes/header.liquid).
+  This page only redirects old or shared /cv/ links to the latest assets/files/minho-jeong-cv.pdf.
+{%- endcomment -%}
+{%- assign cv_pdf = '/assets/files/minho-jeong-cv.pdf' | relative_url -%}
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+  <head>
+    <meta charset="utf-8">
+    <title>CV | {{ site.first_name }} {{ site.last_name }}</title>
+    <meta name="robots" content="noindex">
+    <link rel="canonical" href="{{ cv_pdf | prepend: site.url }}">
+    <meta http-equiv="refresh" content="0; url={{ cv_pdf }}">
+  </head>
+  <body>
+    <p><a href="{{ cv_pdf }}">Open the CV (PDF)</a></p>
+  </body>
+</html>
