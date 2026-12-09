@@ -2,7 +2,7 @@
 
 Prepared on September 24, 2026; updated on December 9, 2026. This file is excluded from the generated website.
 
-- The user-provided `CV (5).pdf` is the initial source for the biography, education, industry experience, teaching, honors, and professional email addresses. Subsequent direct user edits take precedence. Its bytes are preserved in `assets/files/minho-jeong-cv.pdf`.
+- The user-provided `CV (5).pdf` is the initial source for the biography, education, industry experience, teaching, honors, and professional email addresses. Subsequent direct user edits take precedence. On December 10, 2026, the user replaced the downloadable CV with an updated `CV.pdf` (two pages, LaTeX); its bytes are preserved in `assets/files/minho-jeong-cv.pdf`.
 - [GitHub profile](https://github.com/Chessjeong): name, portrait, location, GitHub and LinkedIn profiles, and the pinned Causilo project.
 - [Google Scholar](https://scholar.google.com/citations?user=d0IeCM4AAAAJ): the user supplied the profile URL. The profile was read in the browser on November 4, 2026 and listed six records: Causilo, View Space, and four additional arXiv preprints. Citation counts are not displayed on the website.
 - [View Space on arXiv](https://arxiv.org/abs/2512.11561): canonical title, full author names, paper URL, and ICML 2026 acceptance. Also corroborated by [the official repository](https://github.com/dooho00/graph-view-space) and [Jaemin Yoo's homepage](https://jaeminyoo.github.io/).
