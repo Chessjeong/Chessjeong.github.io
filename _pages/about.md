@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: Founding Research Scientist at <a href='https://github.com/nums-ai'>Nums AI</a> · Integrated M.S.–Ph.D. Student at <a href='https://en.snu.ac.kr/'>Seoul National University</a>
 
